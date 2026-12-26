@@ -3,14 +3,6 @@
 <a href="https://www.youtube.com/watch?v=phL6fDiYNJk" target="_blank"> <img src="https://github.com/4uzhoy/4uzhoy/blob/main/.assets/3aUBB77TdKYLrdb01F36GCxNCH9M3s8iNCw_MxWS1GM.webp" width="44" height="36"></a> |
   <img src="https://img.shields.io/badge/Status-Live-FF0266?style=for-the-badge&labelColor=29002e"> | <img src="https://badges.pufler.dev/years/4uzhoy"/> |  </div>
 
-### :Who ?
-<div>
-:With passion I craft, where elegance flows, client-side apps that the user knows.</br>
-:Constantly learning, evolving in stride, with Flutter and Go always at my side.</br>
-:I race to keep up with this shining glow, the brave new world that I long to know.</br>
-:In shadows I strive, through silence and woe, shaping futures from darkness where none dare to go.</br>
-</div>
-
 ### :Why ?
 <div align="center"> <h4>Why not ?</h4> </div>
   
